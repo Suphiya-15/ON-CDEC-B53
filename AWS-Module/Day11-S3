@@ -18,7 +18,77 @@ in a region. (stored in min 3 location within a region)
 --> bucket is a flat container for objects.
 --> can not create nested buckets.(bucket inside a bucket)
 --> s3 is region specific.
--->  min and max capacity of s3 object is 0 byte to 50TB.
+--> min and max capacity of s3 object is 0 byte to 50TB.
 --> you can have upto 100 buckets per account by default. (can be increased by request)
 
+**S3 Storage Classes**
+
+1. S3 Standard:
+--> Frequently accesses data
+--> storage cost is higher, but very less charge for accessing data
+--> (eg. mumbai --> $0.023/gb/month)
+
+2. S3 Standard IA: Infrequent access
+--> less frequently accessed data
+--> storage cost is cheaper than s3 standard, accessing charges is more
+
+3. S3 One Zone IA:
+--> one zone
+--> Infrequently accessed data
+
+4. Intelligent tiering:
+
+5. Glacier---> long lived data
+
+   ---> 1. Instant Retrieval: retrieval in millisecond
+   ---> 2. Flexible Retrieval: flexibility to retrive data
+   ---> 3. Deep Archive: retrievaltime in hours
+
+
+**Lifecycle management**
+--> S3 life cycle rule in AWS automatically manage object storage stored in an s3 bucket based on their age or other codition.
+
+
+client_requirements.txt---> 30 days --> s3 standard
+                       ---> 60 days --> IA
+                       ---> 120 days --> deep archive
+                       ---> 365 days --> delete
+
+**S3 access management**
+1. ACL : Access Control List
+2. Bucket Policy
+
+--> AWS CloudShell is a browser-based terminal provided by Amazon Web Services (AWS). It allows you to execute AWS CLI commands directly from the AWS Management Console without installing AWS CLI on your local computer.
+
+--> Sign up for free
+explain cloud shell in AWS give me comands to create bucket, upload , download data in bucket
+
+AWS CloudShell – Explanation and S3 Bucket Commands
+1. What is AWS CloudShell?
+AWS CloudShell is a browser-based terminal provided by Amazon Web Services (AWS). It allows you to execute AWS CLI commands directly from the AWS Management Console without installing AWS CLI on your local computer.
+
+
+ --> You can use AWS CloudShell to:
+1. Create and manage S3 buckets.
+2. Upload and download files.
+3. Manage EC2 instances.
+4. Work with IAM users and roles.
+5. Manage other AWS services using CLI commands.
+eg:
+commands for S3
+1. Create bucket
+aws s3 mb s3://my-first-cloud-bucket-2026
+
+2. Remove bucket
+aws s3 rb s3://my-first-cloud-bucket-2026
+
+3. List all S3 buckets
+aws s3 ls
+
+4. Upload files to bucket
+aws s3 cp sample.txt s3://my-first-cloud-bucket-2026
+
+5. Download files from bucket
+aws s3 cp s3://my-first-cloud-bucket-2026/sample.txt .
+--> Here, . means download the file into the current directory
 
