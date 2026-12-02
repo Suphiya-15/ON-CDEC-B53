@@ -60,10 +60,7 @@ client_requirements.txt---> 30 days --> s3 standard
 
 --> AWS CloudShell is a browser-based terminal provided by Amazon Web Services (AWS). It allows you to execute AWS CLI commands directly from the AWS Management Console without installing AWS CLI on your local computer.
 
---> Sign up for free
-explain cloud shell in AWS give me comands to create bucket, upload , download data in bucket
-
-AWS CloudShell – Explanation and S3 Bucket Commands
+AWS CloudShell –
 1. What is AWS CloudShell?
 AWS CloudShell is a browser-based terminal provided by Amazon Web Services (AWS). It allows you to execute AWS CLI commands directly from the AWS Management Console without installing AWS CLI on your local computer.
 
@@ -91,4 +88,5 @@ aws s3 cp sample.txt s3://my-first-cloud-bucket-2026
 5. Download files from bucket
 aws s3 cp s3://my-first-cloud-bucket-2026/sample.txt .
 --> Here, . means download the file into the current directory
+
 

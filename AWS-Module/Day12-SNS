@@ -1,0 +1,23 @@
+                            SNS
+                Simple Notification Service
+
+--> AWS SNS (Amazon Simple Notification Service) is a fully managed messaging service
+    provided by Amazon Web Services (AWS) that allows applications to send 
+    notifications and messages to multiple subscribers or users.
+
+--> **Components of AWS SNS**
+----> AWS SNS has the following main components:
+
+1. Publisher
+- A publisher is an application or service that sends messages to an SNS topic.
+- It publishes messages whenever an event occurs.
+
+2. Topic
+- A topic is a communication channel in AWS SNS.
+- Publishers send messages to topics.
+- Topics distribute messages to all their subscribed endpoints.
+
+3. Subscriber
+- A subscriber is a person, application, or service that receives messages from an SNS topic.
+- Multiple subscribers can subscribe to one topic.
+
