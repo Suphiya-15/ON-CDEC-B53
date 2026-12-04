@@ -1,0 +1,59 @@
+                                    RDS
+                        Rlational Database System
+                                     ---------------> Database
+
+what is data??
+--> Data means raw facts and figures that we collect.
+eg: Your name, address, phone number etc
+--> when we organize and give meaning to these values they become useful information
+
+what is database?
+--> Adatabase is an organized collection of related data that can be stored, accssed, managed and updated.
+Entrollment no: MT2040006
+
+what is DBMS?
+--> DBMS stands for Database Management System
+--> it is software that helps us to store, retrieve, update and amange data inside a database.
+--> types of DBMS:
+1. RDBMS ---------> Relational Database Management system 
+2. Hierarchical DBMS
+3. Network DBMS
+4. NoSql DBMS
+
+
+**RDBMS**
+--> RDBMS stores data in the form of tables and establishes relationships between tables.
+eg:
+roll_no. name.     roll_no.  course.       course.   teacher --> attribute/feild
+1.     seema.        1.        AWS            AWS      Suphiya
+2.     atul.         2.        Devops.       Devops.    Mayur
+----> record/tuple/row
+
+--> Primary key is a column that uniquely identifies each record in a table.
+--> A primary key must contains unique value
+--> A Primary key can not contains NULL values.
+
+--> Famous RDBMS: MySQl, MariaDB, PostreSQL, Oracle, Microsoft SQL sever
+
+--> Schema: A schema is the logical structure or blueprint of database
+
+-->HW ----> SQL vs NoSQL
+
+---> Famous NoSql Databases: DynamoDB, MongoDB etc
+
+--> SQL language ---> Structured Query Language
+
+
+RDS:
+AWS manages:
+
+1. Security
+2. Automated Backup
+3. High Availability
+4. Maintenance
+5. software updates
+
+User manage:
+1. database settings
+2. Schema 
+
