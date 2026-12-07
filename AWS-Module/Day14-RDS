@@ -57,3 +57,13 @@ User manage:
 1. database settings
 2. Schema 
 
+                                    **RDS Project**
+
+    Frontend: 
+    --> It is the part of an application that users can see and interact with.
+
+    Backend:
+    --> Backend is the server side part of an application. it works behind the scenes.
+
+    
+
