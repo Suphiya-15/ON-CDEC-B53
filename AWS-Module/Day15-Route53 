@@ -1,0 +1,34 @@
+                               Route53
+                                 --------> Networking
+
+DNS server --> port no 53
+
+DNS: Domain Name System
+--> It translate a human readable domain name into an IP address.
+
+--> Route 53 is a DNS service provided by AWS
+--> you can use Route53 to register domain name, route traffic for your domian to your AWS resources and monitor health checks.
+
+TLD : Top Level Domain
+1. Generic Level Domain. --> .com , .org , .edu , .net , .gov
+2. Geographic Level Domain --> .in , .cn , .us , .pk 
+
+--> Route53 is a global service
+
+**Steps to configure Route53**
+1. first you nedd to register a domain name. (purchased using route53 or from any other registrar eg. GoDaddy)
+2. create hosted zone. (this step is done automatically if you register your domain using route53)
+3. inside hosted zone add records. (configuration step)
+
+Hosted Zone:
+--> it is container for records
+--> types of HZ :
+1. Public HZ
+--> used for domains accessible over the public Internet
+2. Private HZ
+--> used for internal DNS resolution within VPC
+
+--> for each public hosted zone that you create, amazon route53 automatically creates NS record (Name server) and SOA record (Start of Authority).
+--> NS records is useful for resolving your Domain
+--> SOA record is nothing but a detail of your domain
+--> 4 NS records will be created
