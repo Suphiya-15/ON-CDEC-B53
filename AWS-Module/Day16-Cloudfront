@@ -1,0 +1,10 @@
+                                Cloudfront
+                                    --------> Networking
+
+Latency:
+-->It is the time taken by data to travel from the source to the destination and 
+receive a response.
+
+--> Cloudfront is a CDN service provided by AWS.
+--> Cloudfront helps users access website content from a location closer to them 
+insted of accessing the origin server everytime.
