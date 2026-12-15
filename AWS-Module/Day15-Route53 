@@ -33,3 +33,29 @@ Hosted Zone:
 --> SOA record is nothing but a detail of your domain
 --> 4 NS records will be created
 
+**Route53 Records**
+--> Record tells DNS where to send request for a domain name
+
+domain name --> aws.com
+ec2 public ip --> 13.234.56.78
+
+--> record types:
+1. A record: (Address) 
+--> An A record maps a domain name to IPv4 adress
+eg: aws.com ----> 13.234.56.78
+
+2. AAAA record: (Address)
+--> an AAAA record maps a domain name to IPv6 address
+eg: aws.com ----> 2001:db8:1...
+IPv4 = 32 bit = A
+IPv6 = 128 bit = 32 + 32 + 32 + 32 = AAAA
+
+3. CNAME record: (Canonical NAME)
+A CNAME record maps one domain name to another domain name
+eg: blog.aws.com ---> aws.com
+
+4. MX record:
+--> A MX record identifies the mail servers responsible for receiving emails for your domain.
+
+
+

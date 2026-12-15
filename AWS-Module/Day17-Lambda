@@ -1,0 +1,24 @@
+                                   Lambda
+                                     ------> Compute
+
+--> Lambda is a serverless service that allows us to run code without creating or managing servers.
+
+--> Lambda manages
+1. Provisioning capacity of the compute fleets
+2. handles server and OS manaintenance
+3. Monitor resource health
+4. Deploy your code
+5. Apply security patches
+6. provide high availability and autoscaling
+
+--> Lambda execute your code when needed. scale automatically from a few request per day to thousand per second.
+--> Lambda supports:
+-----> nodejs, .net, powershell, c#, ruby, python, go languages
+
+--> EC2 vs Lambda
+
+--> Lambda function : the code that you want lambda to run is know as Lambda function.
+
+--> Trigger : it is an event that starts the Lambda function
+
+--> maximum execution time 15 min 
