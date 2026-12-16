@@ -1,0 +1,14 @@
+
+---> A placement group is a way to control how AWS places your EC2 instances on the physical hardware.
+
+--> Types of placement group
+1. Cluster Placement group
+--> if you use cluster , AWS tries to place these instances close togather to improve network communication.
+--> single AZ
+--> same physical rack / hardware
+
+2. Spread Placement group
+--> place EC2 instance on seperate underlying hardware/ different racks
+
+3. Partition Placement group
+--> spreads your instances across logical partitions so that groups of instances in one partition do not share the underlying hardware with groups of instances in different partitions.
