@@ -1,0 +1,71 @@
+                               
+what is application?
+--> Application is a program built to solve a problem for users.
+
+SDLC --> Software development Life cycle
+--> it is step by step process to develop an application, test it, deploy it and maintain it.
+
+--> Stages of SDLC:
+1. Requirment Gathering
+2. Planning
+3. Design 
+4. Development
+5. Testing
+6. Deployment 
+7. Maintenance
+
+--> two SDLC Models:
+1. Waterfall Model
+--> int his model, we complete one phase before moving to the next phase.
+--> disadvantages
+1. changes are difficult.
+2. testing happens after development
+
+
+2. Agile Model
+--> instead of developing the complete application, we divide the work into smaller parts and develop the application step by step. sprints
+
+sprints:
+--> it is a fixed time period in which a team completes selected tasks.
+
+**Frontend and backend**
+--> frontend is the user facing part of an application
+--> frontend technologies
+1. HTML
+2. CSS
+3. React
+4. Java script
+5. Angular
+
+--> Backend is the server side part of an application
+--> it handles logic, process request, coomunicate with database and send response to frontend
+--> backend technologies:
+1. Python
+2. Node js
+3. java
+4. PHP
+5. .NET
+
+--> database technologies
+1. Mysql
+2. MariaDB
+3. PostgreSQL
+4. MongoDB
+5. Oracle
+
+**API** --> Application Programming Interface
+API methods:
+1. GET --> Retrieve data 
+2. POST --> Create data
+3. PUT --> update/replace data
+4. PATCH --> partially update data
+5. DELETE --> delete data
+
+--> Food application CI/CD pipeline
+1. developer(Git, Github/gitlab) --> push code to github
+2. Jenkins(CI/CD pipeline) --> pipeline automatically starts
+3. Build(Meven)--> create artifacts
+4. Test(SonarQube)--> execute tasks automatically
+5. containerization(Docker) --> package application and dependancies
+6. Deploy(AWS/kuberenetes/terraform(IaC)) --> deploy application to infrastructure
+7. Monitoring(Cloudwatch/datadog)-->check applocation helath and performance
