@@ -18,3 +18,25 @@ apt update
 apt install git-all -y
 git --version
 
+**Git Stages**
+1. Working area
+2. Staging area
+3. Local Repo
+
+**Git Basic Commands**
+1. git init
+--> It converts your folder into a git repository
+--> it will create hidden folder git. this folder stores --> all version history, commits, branch information
+--> without .git, git can not work
+
+2. git config --global user.name "name"
+--> configure user name
+eg: git config --global user.name "Suphiya"
+
+3. git config --global user.email "abc@email.com"
+--> configure email
+eg: git config --global user.email "suphiya@gmail.com"
+
+4. git config --list
+--> view git configuration
+
