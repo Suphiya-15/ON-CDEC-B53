@@ -1,0 +1,20 @@
+                                 SCM
+                         Source Code Management
+
+**Types of SCM**
+1. CVCS : Centralized Version Control System
+2. DVCS : Distributed Version Control System
+ 
+                                **GIT**
+
+--> GIT : Global Information Tracker
+--> GIT developed by Linus Torvals in 2005
+--> It is version control system that helps track changes in code. It is world popular. it is free and open source.
+--> used for --> to track history and to collaborate with all other developer
+
+**GIT installtion steps:**
+sudo su -
+apt update
+apt install git-all -y
+git --version
+
