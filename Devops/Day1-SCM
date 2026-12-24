@@ -40,3 +40,40 @@ eg: git config --global user.email "suphiya@gmail.com"
 4. git config --list
 --> view git configuration
 
+5. git status 
+--> shows the current state of your project
+--> it tells you-->
+1. what files are changed
+2. what is ready to commit
+3. what is not tracked
+--> check what is happning in your project
+
+6. git add
+--> git add is used to move changes from your working area to staging area
+--> select files you want to save
+--> syntax:
+1. git add <file_name>
+--> add single file
+2. git add <file1> <file2>
+--> add multiple files
+3. git add .
+--> add all files
+
+7. git commit 
+--> git commit is used to permanently save your changes in git.
+--> git commit take a snapshot of your stanged files.
+--> syntax:  git commit -m "msg"
+here,
+-m means msg, this msg explains what changes you made and why you made them
+
+8. git log
+--> git log shows history of commit in your project
+--> git log = view all savwd snapshots
+--> for each commit
+commid ID : alphanumrical 40 character 
+Auther Name
+Date and time
+Commit msg
+--> syntax:  git log
+-->.         git log --oneline
+
