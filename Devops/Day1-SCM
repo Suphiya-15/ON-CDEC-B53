@@ -20,8 +20,15 @@ git --version
 
 **Git Stages**
 1. Working area
+--> Working directory is the location where we create, modify, and delete project files.
+
 2. Staging area
-3. Local Repo
+--> he staging area is an intermediate area where we prepare changes before committing them to the repository.
+
+3. Repository (Local Repository)
+--> The local repository stores committed changes along with their history.
+
+
 
 **Git Basic Commands**
 1. git init
@@ -76,4 +83,61 @@ Date and time
 Commit msg
 --> syntax:  git log
 -->.         git log --oneline
+
+9. git show
+--> used to see the details of a perticular commit, including what changes were made in that commit
+syntax:  git show 
+         git show <commit-id>
+
+**Git Undo and Recovery Commands**
+
+10. git restore
+--> used to discard changes made to the files and bring them back to their pervious state.
+--> working area
+---> syntax:  git restore <file_name>
+-----> Discard unstaged changes
+
+--> staging area
+---> syntax:  git restore --staged <file_name>
+-----> unstaged changes
+
+--> local repo
+----> syntax: latest comit -->  git restore --source=HEAD <file_name>
+----> syntax: particular commit ---> git restore --source=<comit-id> <file_name>
+
+===> "All these restore commands changes file content or staging state but they can not move HEAD or delete commit"
+
+11. git revert
+--> This command is used to undo previous commit by creating new commit.
+--> undo a commit safely without deleting history
+--> when you made wrong commit or if bugs or errors added to file then use git revert
+syntax: git revert <commit-id>
+        git revert HEAD
+
+edit msg: you can change the msg and then use 
+ctrl+o to save
+enter
+ctrl+x to exit
+
+12. git reset
+--> it moves the current pointer to an older commit and completely removes the changes and delete commit
+syntax: git reset --hard <commit-id>
+
+hw: git restore vs git revert vs git reset
+
+**Git branching command**
+--> A branch is an independant working area where developers can make changes without affecting the main code or project.
+
+branching comands:
+
+1. git branch
+--> check your existing branches
+
+2. git branch <branch-name>
+--> create new branch
+
+3. git checkout <branch_name> / git switch <branch_name>
+--> to switch branch
+
+
 
