@@ -139,5 +139,39 @@ branching comands:
 3. git checkout <branch_name> / git switch <branch_name>
 --> to switch branch
 
+4. git merge <branch_name>
+--> to merge chenages 
+
+5. git branch -d <branch_name>
+--> to delete branch
+
+**Github comands**
+
+1. git remote add origin <repo_url>
+--> to establish a connection between local repo and remote repo(github)
+here,
+git = working with git
+remote = manage remote repo
+add = add new remote connection
+origin = nickname for remote repo
+url = actual github repo address
+
+2. git push -u origin master
+--> to upload your local commits to guthub
+
+3. git pull origin master
+--> get the latest changes or code from github
+
+**steps to generate token**
+1. goto settings
+2. select developer setting
+3. generate classic token
+4. give full permisiions
+5. copy token
+
+HW: git pull vs git fetch vs git clone
+
+
+
 
 
